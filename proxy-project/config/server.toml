@@ -1,0 +1,55 @@
+# Proxy Server Configuration
+# ==========================
+
+[server]
+# Address and port to listen on
+host = "127.0.0.1"
+port = 8888
+
+# Maximum pending connections in the accept queue
+backlog = 100
+
+[concurrency]
+# Maximum simultaneous client connections
+max_connections = 100
+
+[timeouts]
+# Timeout for reading from client (seconds)
+client_read = 30.0
+
+# Timeout for connecting to upstream server (seconds)
+upstream_connect = 10.0
+
+# Timeout for reading from upstream server (seconds)
+upstream_read = 30.0
+
+[logging]
+# Log level: DEBUG, INFO, WARNING, ERROR
+level = "INFO"
+
+# Log file path (relative to project root)
+file = "logs/proxy.log"
+
+# Maximum log file size before rotation (MB)
+max_size_mb = 10
+
+# Log format: "text" or "json"
+format = "text"
+
+[filtering]
+# Path to blocked domains file
+blocked_domains_file = "config/blocked_domains.txt"
+
+# Enable wildcard/suffix matching (e.g., *.example.com)
+enable_wildcard = false
+
+[cache]
+# Enable response caching (optional feature)
+enabled = false
+
+# Maximum cache size (MB)
+max_size_mb = 100
+
+# Default TTL for cached responses (seconds)
+default_ttl = 300
+

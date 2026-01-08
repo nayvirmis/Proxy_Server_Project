@@ -1,0 +1,16 @@
+# Blocked Domains and IPs
+# =======================
+# One entry per line. Lines starting with # are comments.
+# Entries are case-insensitive (automatically lowercased).
+#
+# Examples:
+#   example.com      - blocks example.com exactly
+#   *.badsite.org    - blocks all subdomains of badsite.org (if wildcard enabled)
+#   192.0.2.5        - blocks specific IP address
+#
+# Add domains/IPs below this line:
+
+# Test blocked domain - used in test scripts
+httpbin.org
+blocked-test.example.com
+192.0.2.100

@@ -1,0 +1,13 @@
+# Core dependencies (none needed - using stdlib only)
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Development
+mypy>=1.5.0
+
+# Optional: Configuration parsing (stdlib tomllib used for Python 3.11+)
+# toml>=0.10.2  # Only if Python < 3.11
+

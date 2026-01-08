@@ -1,0 +1,87 @@
+2025-12-23 22:08:34 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-23 22:08:34 [INFO] src.server: Server started on 127.0.0.1:18889 (max_connections=100)
+2025-12-23 22:08:34 [INFO] __main__: Proxy server listening on 127.0.0.1:18889
+2025-12-23 22:08:36 [INFO] src.server: BLOCKED: httpbin.org for 127.0.0.1:55467
+2025-12-23 22:08:36 [WARNING] src.server: Parse error from 127.0.0.1:55469: Invalid request line: INVALID
+2025-12-23 22:08:36 [INFO] __main__: Received signal SIGTERM, initiating shutdown...
+2025-12-23 22:08:36 [INFO] src.server: Initiating graceful shutdown...
+2025-12-23 22:08:36 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-23 22:08:36 [INFO] __main__: Server stopped
+2025-12-23 22:08:48 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-23 22:08:48 [INFO] src.server: Server started on 127.0.0.1:18890 (max_connections=100)
+2025-12-23 22:08:48 [INFO] __main__: Proxy server listening on 127.0.0.1:18890
+2025-12-23 22:08:50 [INFO] __main__: Received signal SIGTERM, initiating shutdown...
+2025-12-23 22:08:50 [INFO] src.server: Initiating graceful shutdown...
+2025-12-23 22:08:50 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-23 22:08:50 [INFO] __main__: Server stopped
+2025-12-23 22:33:02 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-23 22:33:02 [ERROR] __main__: Server error: [Errno 48] error while attempting to bind on address ('127.0.0.1', 18888): address already in use
+2025-12-23 22:33:02 [INFO] src.server: Initiating graceful shutdown...
+2025-12-23 22:33:02 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-23 22:33:02 [INFO] __main__: Server stopped
+2025-12-23 22:33:13 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-23 22:33:13 [INFO] src.server: Server started on 127.0.0.1:18891 (max_connections=100)
+2025-12-23 22:33:13 [INFO] __main__: Proxy server listening on 127.0.0.1:18891
+2025-12-23 22:33:16 [INFO] src.server: BLOCKED: httpbin.org for 127.0.0.1:57214
+2025-12-23 22:33:16 [WARNING] src.server: Parse error from 127.0.0.1:57215: Invalid request line: INVALID REQUEST
+2025-12-23 22:33:16 [INFO] __main__: Received signal SIGTERM, initiating shutdown...
+2025-12-23 22:33:16 [INFO] src.server: Initiating graceful shutdown...
+2025-12-23 22:33:16 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-23 22:33:16 [INFO] __main__: Server stopped
+2025-12-25 14:16:18 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 14:16:18 [INFO] src.server: Server started on 127.0.0.1:8888 (max_connections=100)
+2025-12-25 14:16:18 [INFO] __main__: Proxy server listening on 127.0.0.1:8888
+2025-12-25 14:16:36 [INFO] src.server: BLOCKED: httpbin.org for 127.0.0.1:51343
+2025-12-25 14:36:22 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 14:36:22 [ERROR] __main__: Server error: [Errno 48] error while attempting to bind on address ('127.0.0.1', 8888): address already in use
+2025-12-25 14:36:22 [INFO] src.server: Initiating graceful shutdown...
+2025-12-25 14:36:22 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-25 14:36:22 [INFO] __main__: Server stopped
+2025-12-25 14:56:54 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 14:56:54 [ERROR] __main__: Server error: [Errno 48] error while attempting to bind on address ('127.0.0.1', 8888): address already in use
+2025-12-25 14:56:54 [INFO] src.server: Initiating graceful shutdown...
+2025-12-25 14:56:54 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-25 14:56:54 [INFO] __main__: Server stopped
+2025-12-25 14:59:44 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 14:59:44 [ERROR] __main__: Server error: [Errno 48] error while attempting to bind on address ('127.0.0.1', 8888): address already in use
+2025-12-25 14:59:44 [INFO] src.server: Initiating graceful shutdown...
+2025-12-25 14:59:44 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-25 14:59:44 [INFO] __main__: Server stopped
+2025-12-25 15:06:15 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 15:06:15 [ERROR] __main__: Server error: [Errno 48] error while attempting to bind on address ('127.0.0.1', 8888): address already in use
+2025-12-25 15:06:15 [INFO] src.server: Initiating graceful shutdown...
+2025-12-25 15:06:15 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-25 15:06:15 [INFO] __main__: Server stopped
+2025-12-25 15:07:04 [INFO] __main__: Received signal SIGTERM, initiating shutdown...
+2025-12-25 15:07:04 [INFO] src.server: Initiating graceful shutdown...
+2025-12-25 15:07:04 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-25 15:07:04 [INFO] __main__: Server stopped
+2025-12-25 15:09:53 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 15:09:53 [INFO] src.server: Server started on 127.0.0.1:8888 (max_connections=100)
+2025-12-25 15:09:53 [INFO] __main__: Proxy server listening on 127.0.0.1:8888
+2025-12-25 15:16:36 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 15:16:36 [INFO] src.server: Server started on 127.0.0.1:8888 (max_connections=100)
+2025-12-25 15:16:36 [INFO] __main__: Proxy server listening on 127.0.0.1:8888
+2025-12-25 15:17:35 [INFO] src.server: BLOCKED: httpbin.org for 127.0.0.1:55154
+2025-12-25 15:33:01 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 15:33:01 [INFO] src.server: Server started on 127.0.0.1:8888 (max_connections=100)
+2025-12-25 15:33:01 [INFO] __main__: Proxy server listening on 127.0.0.1:8888
+2025-12-25 15:33:59 [INFO] src.server: BLOCKED: httpbin.org for 127.0.0.1:55824
+2025-12-25 15:53:45 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 15:53:45 [INFO] src.server: Server started on 127.0.0.1:8888 (max_connections=100)
+2025-12-25 15:53:45 [INFO] __main__: Proxy server listening on 127.0.0.1:8888
+2025-12-25 15:54:28 [INFO] src.server: BLOCKED: httpbin.org for 127.0.0.1:56991
+2025-12-25 15:55:17 [WARNING] src.server: Parse error from 127.0.0.1:57010: Invalid request line: INVALID REQUEST
+2025-12-25 15:58:21 [INFO] __main__: Received signal SIGTERM, initiating shutdown...
+2025-12-25 15:58:21 [INFO] src.server: Initiating graceful shutdown...
+2025-12-25 15:58:21 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-25 15:58:21 [INFO] __main__: Server stopped
+2025-12-25 16:00:22 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-25 16:00:22 [INFO] src.server: Server started on 127.0.0.1:8888 (max_connections=100)
+2025-12-25 16:00:22 [INFO] __main__: Proxy server listening on 127.0.0.1:8888
+2025-12-25 16:01:07 [INFO] src.server: BLOCKED: httpbin.org for 127.0.0.1:57486
+2025-12-25 16:01:58 [WARNING] src.server: Parse error from 127.0.0.1:57499: Invalid request line: INVALID REQUEST
+2025-12-25 16:02:30 [INFO] __main__: Received signal SIGTERM, initiating shutdown...
+2025-12-25 16:02:30 [INFO] src.server: Initiating graceful shutdown...
+2025-12-25 16:02:30 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-25 16:02:30 [INFO] __main__: Server stopped

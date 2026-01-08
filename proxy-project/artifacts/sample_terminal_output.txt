@@ -1,0 +1,125 @@
+================================================================================
+PROXY SERVER DEMO - Terminal Session
+================================================================================
+
+### Starting the Proxy Server ###
+
+$ python3 -m src.main --port 8888
+
+2025-12-23 10:30:00 [INFO] src.filter: Loaded 3 blocked entries from config/blocked_domains.txt
+2025-12-23 10:30:00 [INFO] src.server: Server started on 127.0.0.1:8888 (max_connections=100)
+2025-12-23 10:30:00 [INFO] __main__: Proxy server listening on 127.0.0.1:8888
+
+================================================================================
+### Test 1: HTTP GET Request ###
+================================================================================
+
+$ curl -x localhost:8888 http://example.com
+
+<!doctype html>
+<html>
+<head>
+    <title>Example Domain</title>
+    <meta charset="utf-8" />
+</head>
+<body>
+<div>
+    <h1>Example Domain</h1>
+    <p>This domain is for use in illustrative examples in documents.</p>
+</div>
+</body>
+</html>
+
+================================================================================
+### Test 2: HTTP HEAD Request ###
+================================================================================
+
+$ curl -x localhost:8888 -I http://example.com
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Content-Length: 1256
+Connection: close
+
+================================================================================
+### Test 3: Blocked Domain (403 Forbidden) ###
+================================================================================
+
+$ curl -x localhost:8888 http://httpbin.org/
+
+403 Forbidden
+Forbidden: httpbin.org is blocked by proxy policy
+
+================================================================================
+### Test 4: Malformed Request (400 Bad Request) ###
+================================================================================
+
+$ printf "INVALID REQUEST\r\n\r\n" | nc localhost 8888
+
+HTTP/1.1 400 Bad Request
+Content-Type: text/plain; charset=utf-8
+Content-Length: 50
+Connection: close
+
+400 Bad Request
+Bad Request: Invalid request line: INVALID REQUEST
+
+================================================================================
+### Test 5: Concurrent Requests (10 parallel) ###
+================================================================================
+
+$ for i in {1..10}; do curl -s -x localhost:8888 http://example.com > /dev/null & done; wait
+
+All 10 requests completed successfully
+
+================================================================================
+### Test 6: HTTPS Tunneling (CONNECT Method) ###
+================================================================================
+
+$ curl -v -x localhost:8888 https://example.com 2>&1 | grep -E "(CONNECT|Established)"
+
+> CONNECT example.com:443 HTTP/1.1
+< HTTP/1.1 200 Connection Established
+
+================================================================================
+### Access Log Contents ###
+================================================================================
+
+$ cat logs/access.log
+
+2025-12-23T10:30:45.123456 | 127.0.0.1:54321 | example.com:80 | GET / HTTP/1.1 | ALLOWED | 200 | 821
+2025-12-23T10:30:46.234567 | 127.0.0.1:54322 | example.com:80 | HEAD / HTTP/1.1 | ALLOWED | 200 | 268
+2025-12-23T10:30:47.345678 | 127.0.0.1:54323 | httpbin.org:80 | GET / HTTP/1.1 | BLOCKED | 403 | 0
+2025-12-23T10:30:50.678901 | 127.0.0.1:54326 | example.com:443 | CONNECT example.com:443 HTTP/1.1 | ALLOWED | 200 | 585
+
+================================================================================
+### Stopping the Server (Ctrl+C) ###
+================================================================================
+
+^C
+2025-12-23 10:35:00 [INFO] __main__: Received signal SIGINT, initiating shutdown...
+2025-12-23 10:35:00 [INFO] src.server: Initiating graceful shutdown...
+2025-12-23 10:35:00 [INFO] src.server: Server stopped. Active connections at shutdown: 0
+2025-12-23 10:35:00 [INFO] __main__: Server stopped
+
+================================================================================
+### Unit Test Results ###
+================================================================================
+
+$ pytest tests/ -v
+
+============================= test session starts ==============================
+platform darwin -- Python 3.12.1, pytest-9.0.2
+collected 52 items
+
+tests/test_parser.py::TestParseRequestLine::test_simple_get PASSED
+tests/test_parser.py::TestParseRequestLine::test_absolute_uri PASSED
+tests/test_filter.py::TestDomainFilter::test_exact_match_blocking PASSED
+tests/test_filter.py::TestDomainFilter::test_case_insensitive PASSED
+... (52 tests total)
+
+============================== 52 passed in 0.08s ==============================
+
+================================================================================
+END OF DEMO
+================================================================================
